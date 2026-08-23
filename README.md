@@ -1,2 +1,2 @@
 # Naamfung-Support
-Naamfung App Support
+If you have any questions, please submit an issue.
