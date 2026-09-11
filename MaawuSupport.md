@@ -1,6 +1,6 @@
 # Maawu Support
 
-Maawu helps you redact private content in photos on your iPhone. Pick a photo from your library, detect avatars and IDs, faces, QR codes and barcodes, and text on this device, cover what you choose, then save or share a new redacted image. Your original photo in the library is not modified.
+Maawu helps you redact private content in photos on your iPhone. Pick a photo from your library, detect avatars and nicknames, faces, QR codes and barcodes, and text on this device, cover what you choose, then save or share a new redacted image. Your original photo in the library is not modified.
 
 If you have a question, want to report a problem, or need help using the app, you can reach us using the contact information below. No account is required.
 
